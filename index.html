@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e7">
+    <meta name="description" content="The Sunday Edit — thoughtful stories for a slower, more curious life.">
+    <title>The Sunday Edit — Stories for the curious</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="announcement"><span class="announcement-spark">✳</span> A little inspiration for your slower Sunday <span class="announcement-arrow">↗</span></div>
+    <header class="site-header">
+        <details class="left-menu" id="left-menu">
+            <summary aria-label="Open section menu"><span class="left-menu-icon" aria-hidden="true">☰</span><span class="left-menu-label">MENU</span></summary>
+            <nav class="left-menu-panel" aria-label="Page sections">
+                <p class="menu-kicker">TAKE A LOOK AROUND <span>✳</span></p>
+                <a href="#home"><span>01</span> Home</a>
+                <a href="#stories"><span>02</span> Stories</a>
+                <a href="#about"><span>03</span> Our little corner</a>
+                <a href="#newsletter"><span>04</span> The Sunday letter</a>
+                <button class="menu-configure" id="menu-configure" type="button"><span>✳</span> Configure appearance</button>
+            </nav>
+        </details>
+        <a class="brand" href="#home" aria-label="The Sunday Edit home">
+            <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+                <circle class="logo-ring" cx="22" cy="22" r="20"></circle>
+                <path class="logo-sun" d="M15.5 22a6.5 6.5 0 0 1 13 0"></path>
+                <path class="logo-rays" d="M22 11v3m-9 1.5 2.2 2.2m15.6 0 2.2-2.2M22 17v4"></path>
+                <path class="logo-book" d="M9 25.5c4.7-1.6 9.1-.6 13 2.4 3.9-3 8.3-4 13-2.4v9c-4.7-1.6-9.1-.6-13 2.4-3.9-3-8.3-4-13-2.4zM22 28v8.9"></path>
+                <path class="logo-page" d="M12.5 29c2-.4 3.8-.2 5.4.5m13.6-.5c-2-.4-3.8-.2-5.4.5"></path>
+            </svg>
+            <span class="brand-name">the sunday<br>edit</span>
+        </a>
+        <div class="header-actions">
+            <button class="icon-button appearance-button" id="appearance-button" type="button" aria-label="Configure appearance" title="Configure appearance">◈</button>
+            <button class="icon-button theme-button" id="theme-button" type="button" aria-label="Change color theme" title="Change color theme"><span id="theme-icon">☼</span></button>
+            <details class="clock-picker" id="clock-picker">
+                <summary class="clock-summary" aria-label="Choose a time zone">
+                    <span class="clock-icon" aria-hidden="true">◷</span>
+                    <span class="clock-reading"><span id="header-time">--:--</span><span id="header-date">Loading date</span></span>
+                </summary>
+                <div class="clock-popover">
+                    <p class="clock-popover-title">YOUR TIME, YOUR PLACE <span>✳</span></p>
+                    <label class="sr-only" for="timezone-search">Search cities, regions, or time zones</label>
+                    <input class="timezone-search" id="timezone-search" type="search" placeholder="Search cities or regions..." autocomplete="off">
+                    <label class="sr-only" for="timezone-select">Select a time zone</label>
+                    <select class="timezone-select" id="timezone-select" size="8" aria-label="Select a country or time zone"></select>
+                    <p class="timezone-note" id="timezone-note">Date and time update automatically.</p>
+                </div>
+            </details>
+            <button class="text-button account-button" id="account-button" type="button">Log in <span>↗</span></button>
+            <button class="button button-dark write-button" id="write-button" type="button"><span>＋</span> Write a story</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A journal for the curious</p>
+                <h1 id="hero-heading">Stories for a<br>life <em>well noticed.</em></h1>
+                <p class="hero-description">Ideas, rituals, and little adventures for living a more considered life. Poured slowly, best enjoyed with a warm cup of something.</p>
+                <div class="hero-buttons">
+                    <a class="button button-dark" href="#stories">Find your next read <span>↗</span></a>
+                    <a class="text-link" href="#about">Get to know us <span>→</span></a>
+                </div>
+                <div class="hero-note"><span class="note-asterisk">✳</span><span>Independent thoughts,<br>delivered without the noise.</span></div>
+            </div>
+            <div class="hero-art" aria-label="A quiet reading nook with books and a cup of tea">
+                <div class="hero-art-photo"></div>
+                <div class="art-sticker sticker-top">SLOW<br>DOWN <span>✳</span></div>
+                <div class="art-caption"><span class="caption-rule"></span><span>VOL. 04 &nbsp;·&nbsp; NOTES ON NOTICING</span></div>
+                <div class="art-sticker sticker-bottom">take the<br>long way ↗</div>
+                <span class="art-doodle">✳</span>
+            </div>
+            <div class="hero-index"><span>01</span> / 04</div>
+        </section>
+
+        <section class="story-section" id="stories">
+            <div class="section-topline"><span>THE GOOD STUFF</span><span class="section-topline-right">A FEW THINGS WORTH YOUR TIME &nbsp; ✳</span></div>
+            <div class="section-heading-row">
+                <div><p class="eyebrow">Fresh from the journal</p><h2>Read a little <em>closer.</em></h2></div>
+                <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Find a story..." aria-label="Search stories"><kbd>/</kbd></label>
+            </div>
+            <div class="filter-row">
+                <div class="category-list" id="category-list" aria-label="Filter stories by category">
+                    <button class="filter-chip selected" type="button" data-category="All">All stories <span>06</span></button>
+                    <button class="filter-chip" type="button" data-category="Slow living">Slow living</button>
+                    <button class="filter-chip" type="button" data-category="Culture">Culture</button>
+                    <button class="filter-chip" type="button" data-category="Field notes">Field notes</button>
+                    <button class="filter-chip" type="button" data-category="Good things">Good things</button>
+                </div>
+                <label class="sort-control">SORT BY <select id="sort-select" aria-label="Sort stories"><option value="latest">Latest first</option><option value="oldest">Oldest first</option><option value="popular">Most loved</option></select></label>
+            </div>
+            <div class="featured-story" id="featured-story"></div>
+            <div class="story-grid" id="story-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden><span>✳</span><h3>No stories found just yet.</h3><p>Try a different search or category. The good stuff is around here somewhere.</p><button class="text-link" id="clear-filters" type="button">Clear filters <span>→</span></button></div>
+            <div class="load-more-row"><span class="load-more-note">THAT'S THE LATEST, FOR NOW.</span><span class="load-more-flower">✳</span></div>
+        </section>
+
+        <section class="quote-band" id="about">
+            <span class="quote-decoration">“</span>
+            <blockquote>The art of being happy lies in the power of extracting happiness from common things.</blockquote>
+            <div class="quote-credit"><span></span> HENRY WARD BEECHER &nbsp;·&nbsp; A GOOD REMINDER</div>
+            <span class="quote-spark">✳</span>
+        </section>
+
+        <section class="newsletter-section" id="newsletter">
+            <div class="newsletter-flower">✳</div>
+            <p class="eyebrow">A letter, not a funnel</p>
+            <h2>A softer start<br>to your <em>Sunday.</em></h2>
+            <p class="newsletter-copy">A little note from us, with the things we're reading, noticing, and loving lately. No noise. No nonsense.</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <label class="sr-only" for="newsletter-email">Your email address</label>
+                <input id="newsletter-email" type="email" placeholder="Your email address" required>
+                <button class="button button-dark" type="submit">Count me in <span>↗</span></button>
+            </form>
+            <p class="newsletter-fineprint" id="newsletter-message">ONE THOUGHTFUL EMAIL. EVERY OTHER SUNDAY. UNSUBSCRIBE ANYTIME.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <a class="brand footer-brand" href="#home" aria-label="The Sunday Edit home"><svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><circle class="logo-ring" cx="22" cy="22" r="20"></circle><path class="logo-sun" d="M15.5 22a6.5 6.5 0 0 1 13 0"></path><path class="logo-rays" d="M22 11v3m-9 1.5 2.2 2.2m15.6 0 2.2-2.2M22 17v4"></path><path class="logo-book" d="M9 25.5c4.7-1.6 9.1-.6 13 2.4 3.9-3 8.3-4 13-2.4v9c-4.7-1.6-9.1-.6-13 2.4-3.9-3-8.3-4-13-2.4zM22 28v8.9"></path><path class="logo-page" d="M12.5 29c2-.4 3.8-.2 5.4.5m13.6-.5c-2-.4-3.8-.2-5.4.5"></path></svg><span class="brand-name">the sunday<br>edit</span></a>
+        <p>Made slowly, with a little love. <span>✳</span></p>
+        <div class="footer-links"><a href="#stories">Stories</a><a href="#about">About</a><button id="footer-theme" type="button">Theme: <span id="theme-label">Light</span></button></div>
+        <span class="footer-copyright">© 2025 THE SUNDAY EDIT</span>
+    </footer>
+
+    <nav class="scroll-controls" aria-label="Navigate between page sections">
+        <button id="scroll-up" type="button" aria-label="Scroll to previous section" title="Previous section">↑</button>
+        <span id="scroll-position" aria-live="polite">01 / 05</span>
+        <button id="scroll-down" type="button" aria-label="Scroll to next section" title="Next section">↓</button>
+    </nav>
+
+    <dialog class="modal appearance-modal" id="appearance-modal" aria-labelledby="appearance-title">
+        <section class="modal-card appearance-card">
+            <button class="modal-close" type="button" data-close aria-label="Close dialog">×</button>
+            <span class="modal-kicker">MAKE YOURSELF AT HOME</span>
+            <h2 id="appearance-title">Choose your <em>look.</em></h2>
+            <p class="modal-intro">Pick a style for the journal. Your choice is saved on this device and updates the page right away.</p>
+            <div class="style-options" role="group" aria-label="Choose a website style">
+                <button class="style-option" type="button" data-style-choice="classic" aria-pressed="false">
+                    <span class="style-swatch swatch-classic"><i></i><i></i><i></i></span>
+                    <span class="style-option-copy"><strong>Sunday Classic</strong><small>Warm paper &amp; terracotta</small></span><span class="style-check">✓</span>
+                </button>
+                <button class="style-option" type="button" data-style-choice="botanical" aria-pressed="false">
+                    <span class="style-swatch swatch-botanical"><i></i><i></i><i></i></span>
+                    <span class="style-option-copy"><strong>Botanical Notes</strong><small>Garden greens &amp; soft cream</small></span><span class="style-check">✓</span>
+                </button>
+                <button class="style-option" type="button" data-style-choice="coastal" aria-pressed="false">
+                    <span class="style-swatch swatch-coastal"><i></i><i></i><i></i></span>
+                    <span class="style-option-copy"><strong>Coastal Blue</strong><small>Sea glass &amp; deep blue</small></span><span class="style-check">✓</span>
+                </button>
+                <button class="style-option" type="button" data-style-choice="ink" aria-pressed="false">
+                    <span class="style-swatch swatch-ink"><i></i><i></i><i></i></span>
+                    <span class="style-option-copy"><strong>Ink &amp; Paper</strong><small>Minimal black, white &amp; ink</small></span><span class="style-check">✓</span>
+                </button>
+            </div>
+            <div class="appearance-footer"><span id="style-saved-note">Changes save automatically.</span><button class="text-link" id="reset-style" type="button">Reset style <span>↺</span></button></div>
+        </section>
+    </dialog>
+
+    <dialog class="modal" id="login-modal" aria-labelledby="login-title">
+        <form class="modal-card" id="login-form">
+            <button class="modal-close" type="button" data-close aria-label="Close dialog">×</button>
+            <span class="modal-kicker">YOUR LITTLE CORNER</span>
+            <h2 id="login-title">Welcome <em>back.</em></h2>
+            <p class="modal-intro">Sign in to save stories and share a few of your own.</p>
+            <label class="form-label" for="login-name">Your name</label><input class="form-input" id="login-name" name="name" autocomplete="name" placeholder="What should we call you?" required>
+            <label class="form-label" for="login-email">Email address</label><input class="form-input" id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="button button-dark modal-submit" type="submit">Come on in <span>↗</span></button>
+            <p class="form-footnote">This is a demo sign-in stored on this device only.</p>
+        </form>
+    </dialog>
+
+    <dialog class="modal" id="compose-modal" aria-labelledby="compose-title">
+        <form class="modal-card compose-card" id="compose-form">
+            <button class="modal-close" type="button" data-close aria-label="Close dialog">×</button>
+            <span class="modal-kicker">A PAGE OF YOUR OWN</span>
+            <h2 id="compose-title">Write a <em>story.</em></h2>
+            <p class="modal-intro">A thought, a field note, a small thing worth sharing.</p>
+            <label class="form-label" for="story-title">Story title</label><input class="form-input" id="story-title" name="title" maxlength="90" placeholder="Give it a thoughtful title..." required>
+            <div class="form-two-col"><div><label class="form-label" for="story-category">Category</label><select class="form-input" id="story-category" name="category"><option>Slow living</option><option>Culture</option><option>Field notes</option><option>Good things</option></select></div><div><label class="form-label" for="story-read-time">Reading time</label><select class="form-input" id="story-read-time" name="readTime"><option value="3 min read">3 min read</option><option value="5 min read">5 min read</option><option value="8 min read">8 min read</option><option value="10 min read">10 min read</option></select></div></div>
+            <label class="form-label" for="story-excerpt">A short introduction</label><textarea class="form-input" id="story-excerpt" name="excerpt" rows="2" maxlength="180" placeholder="What's this story about? (Up to 180 characters)" required></textarea>
+            <label class="form-label" for="story-content">Your story</label><textarea class="form-input story-body-input" id="story-content" name="content" rows="7" placeholder="Take your time. The good stories always do." required></textarea>
+            <label class="form-label" for="story-image">Cover image URL <span class="optional-label">OPTIONAL</span></label><input class="form-input" id="story-image" name="image" type="url" placeholder="https://...">
+            <div class="compose-footer"><span id="draft-status">Stories are saved on this device.</span><button class="button button-dark" type="submit">Publish story <span>↗</span></button></div>
+        </form>
+    </dialog>
+
+    <dialog class="modal" id="story-modal" aria-labelledby="story-modal-title">
+        <article class="modal-card story-modal-card">
+            <button class="modal-close" type="button" data-close aria-label="Close dialog">×</button>
+            <div class="story-modal-image" id="story-modal-image"></div>
+            <span class="modal-kicker" id="story-modal-meta"></span>
+            <h2 id="story-modal-title"></h2>
+            <p class="story-modal-byline" id="story-modal-byline"></p>
+            <div class="story-modal-content" id="story-modal-content"></div>
+            <button class="text-link story-modal-close" type="button" data-close>Back to all stories <span>←</span></button>
+        </article>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
